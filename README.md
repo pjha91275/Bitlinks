@@ -5,7 +5,7 @@
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC?style=for-the-badge&logo=tailwind-css)
 ![MongoDB](https://img.shields.io/badge/MongoDB-7.0-47A248?style=for-the-badge&logo=mongodb)
 
-> **A modern, full-stack Linktree clone** built for speed and efficiency. This project utilizes the latest features of Next.js 16, React 19, and Tailwind CSS v4 to provide a fast, responsive UI with near-instant profile loading and real-time state synchronization.
+> **A modern, full-stack link sharing platform(Linktree clone)** built for speed and efficiency. This project utilizes the latest features of Next.js 16, React 19, and Tailwind CSS v4 to provide a fast, responsive UI with near-instant profile loading and real-time state synchronization.
 
 ---
 
